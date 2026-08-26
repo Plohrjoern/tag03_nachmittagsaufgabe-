@@ -43,4 +43,9 @@ class PageController extends Controller
             'nachnamen' => $nachnamen
         ]);
     }
+
+    public function fahrplan ()
+    {
+        return view ('fahrplan');
+    }
 }
