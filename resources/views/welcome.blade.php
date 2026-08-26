@@ -1,4 +1,4 @@
-@props(['name'=> "Max Mustermann"])
+@props(['name' => ""])
 
 <x-layout title="Wilkommen">
     <h1>Hello {{ $name }}</h1>

@@ -8,7 +8,7 @@ class PageController extends Controller
 {
     public function index()
     {
-        return view('welcome', ['name' => 'Max Mustermann']);
+        return view('welcome', ['name' => 'Tarek']);
     }
 
     public function ortfluss()
