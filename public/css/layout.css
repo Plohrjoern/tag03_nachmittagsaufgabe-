@@ -96,4 +96,5 @@ footer {
     color: var(--text-dim);
     font-size: 0.85rem;
     padding: 1.5rem;
-    border-top: 4px
+    border-top: 4px;
+}
